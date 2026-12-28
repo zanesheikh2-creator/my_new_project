@@ -1,4 +1,4 @@
-# my_new_project
+# # EqualVoice AI
 Building AI  course project
 EqualVoice AI
 
