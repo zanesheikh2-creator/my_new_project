@@ -4,11 +4,14 @@ EqualVoice AI
 
 Final project for the Building AI course
 
+## Summary
+
+EqualVoice AI is a proposed educational tool that helps young adults explore gender equality through accessible explanations, reliable research and critical-thinking activities. It aims to support informed discussion, digital literacy and independent thinking.
 Summary
 
 EqualVoice AI is a proposed educational tool that helps young adults explore gender equality using accessible explanations, reliable sources and critical-thinking activities. Its purpose is to support informed discussion, not influence users towards predetermined opinions.
 
-Background
+## Background
 
 Young adults encounter information about gender equality through education, social media and everyday conversations. Some information is reliable, while other content may be misleading, oversimplified or presented without context. This can make it difficult to evaluate competing claims.
 
